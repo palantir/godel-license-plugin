@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/palantir/go-license v1.54.0
-	github.com/palantir/godel/v2 v2.209.0
+	github.com/palantir/godel/v2 v2.210.0
 	github.com/palantir/pkg/cobracli v1.4.0
 	github.com/palantir/pkg/matcher v1.3.0
 	github.com/spf13/cobra v1.10.2
@@ -36,7 +36,7 @@ require (
 	github.com/palantir/pkg/gotoolchain v0.1.0 // indirect
 	github.com/palantir/pkg/pkgpath v1.4.0 // indirect
 	github.com/palantir/pkg/specdir v1.4.0 // indirect
-	github.com/palantir/witchcraft-go-error v1.52.0 // indirect
+	github.com/palantir/witchcraft-go-error v1.53.0 // indirect
 	github.com/palantir/witchcraft-go-params v1.52.0 // indirect
 	github.com/pierrec/lz4/v4 v4.1.35 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
